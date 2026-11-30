@@ -1,15 +1,13 @@
 ---
 id: "1_2sFlBsVicGgTelxfXBLERhnXvIvdyecC1xWqMLPEyk"
 title: "Bestyrelsen"
-updatedAt: "2026-11-12T20:22:33.300Z"
-summary: "Andelsboligforeningen Grøndalsvænge ledes af en bestyrelse på 9 medlemmer og 2 suppleanter i samarbejde med foreningens administrator. Alle bestyrelsesmedlemmer skal have bopæl i Grøndalsvænge."
+updatedAt: "2026-11-30T18:38:21.992Z"
+summary: "Bestyrelsen vælges på den ordinære generalforsamling. Medlemmer vælges for to år ad gangen med forskudt udskiftning (halvdelen i lige år, halvdelen i ulige år) for at sikre kontinuitet. Suppleanter vælges for ét år ad gangen."
 ---
 
-Andelsboligforeningen Grøndalsvænge ledes af en bestyrelse på 9 medlemmer og 2 suppleanter i samarbejde med foreningens administrator. Alle bestyrelsesmedlemmer skal have bopæl i Grøndalsvænge.
+Bestyrelsen vælges på den ordinære generalforsamling. Medlemmer vælges for to år ad gangen med forskudt udskiftning (halvdelen i lige år, halvdelen i ulige år) for at sikre kontinuitet. Suppleanter vælges for ét år ad gangen.
 
 ## Valg og sammensætning
-
-Bestyrelsen vælges på den ordinære generalforsamling. Medlemmer vælges for to år ad gangen med forskudt udskiftning (halvdelen i lige år, halvdelen i ulige år) for at sikre kontinuitet. Suppleanter vælges for ét år ad gangen.
 
 Valgt på generalforsamlingen 8. juni 2026:
 

@@ -1,7 +1,7 @@
 ---
 id: "1-FJJF2xLdDjmLgCDvD0aKoZaiV9PSfcOvUh5Hd2UBrI"
 title: "Historie og arkitektur"
-updatedAt: "2026-11-21T17:00:19.952Z"
+updatedAt: "2026-11-30T18:35:27.625Z"
 summary: "Andelsboligforeningen Grøndalsvænge ligger på grænsen mellem Vanløse og København NV. Foreningen blev stiftet den 26. november 1911 som Haveboligforeningen Grøndalsvænge og består i dag af 389 fritliggende andelsboliger. Her er en næsten landlig atmosfære, få minutter fra Københavns centrum."
 ---
 
@@ -14,10 +14,6 @@ Husene er opført mellem 1914 og 1928 af arkitekterne Poul Holsøe og Jesper Tve
 Grøndalsvænge er underlagt en **bevarende lokalplan**, der sikrer, at kvarterets arkitektur og grønne miljø bevares.
 
 \[model: hus-1918\]
-
-## Fællesskab og naboskab
-
-Grøndalsvænge er mere end en samling huse. Foreningen har faste traditioner som fastelavn, sankt hans og høstfest, der samler beboere i alle aldre. Fællesskabet bygger på, at hver andelshaver tager ansvar for sit hus og bidrager til det gode naboskab.
 
 ## Beliggenhed
 

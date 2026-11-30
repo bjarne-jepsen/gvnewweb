@@ -1,7 +1,7 @@
 ---
 id: "1VTafkNmGfhuv1VqJzhCUGg_TD20Ip7RSgMGa_J-3wuU"
 title: "Sådan får du et hus"
-updatedAt: "2026-10-22T17:09:51.430Z"
+updatedAt: "2026-11-30T18:33:55.929Z"
 summary: "I Grøndalsvænge bor familier ofte i generationer. Vejen ind i fællesskabet går typisk gennem foreningens ventelister, der giver fortrinsret til familie og nuværende beboere. En andelshaver kan også bytte sin bolig med en person udefra, hvis vedkommende bor i en leje- eller andelsbolig, hvor…"
 ---
 
@@ -34,6 +34,15 @@ Bliver et hus ikke solgt til arvinger eller internt, går tilbuddet videre til e
 - **Gebyr:** Der er et årligt gebyr for at stå på listen.
 
 De fulde regler står i regulativet for ekspektanter.
+
+## Tilmelding og godkendelse
+
+Ventelisterne ligger i det digitale system Waitly, hvor du kan følge din placering via din personlige profil. Bestyrelsen gennemgår alle tilmeldinger for at sikre, at du opfylder kravene.
+
+- [Tilmeld dig Ekspektancelisten](https://app.waitly.dk/signup/aabb5385-c05e-4858-bb92-f9be4fa73226)
+- [Tilmeld dig Internlisten](https://app.waitly.dk/signup/f917872b-cf64-431e-8f44-f68f7ea63a25)
+
+Når du er godkendt, administrerer du selv dine kontaktoplysninger og følger dit nummer på listen direkte hos Waitly.
 
 ## Uden familietilknytning
 
