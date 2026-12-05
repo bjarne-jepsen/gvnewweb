@@ -42,4 +42,6 @@
   --gutter: clamp(1.25rem, 4vw, 3.75rem);
   --radius: 0;
   --focus-ring: 3px solid var(--color-green);
+  --duration-fast: .15s;
+  --ease-primary: ease;
 }
