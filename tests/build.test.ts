@@ -74,7 +74,7 @@ test('sync → build: kun sektionernes indhold publiceres; URL\'er, redirects og
   expect(home.indexOf('id="seneste-nyt"')).toBeLessThan(home.indexOf('id="genveje"'));
   expect(home).toContain('<p class="more"><a href="/nyheder/">Alle nyheder</a></p>');
   expect(home).not.toContain('class="sections"'); expect(home).not.toContain('Find rundt');
-  expect(home).toContain('<h1>Velkommen</h1>'); expect(home).not.toContain('Lokal prototype med');
+  expect(home).toContain('<h1>Velkommen<span class="visually-hidden"> til Andelsboligforeningen Grøndalsvænge</span></h1>'); expect(home).not.toContain('Lokal prototype med');
   expect(home).not.toContain('class="intro"'); // no intro until the editors write one in _forside
   expect(await html('nyheder/index.html')).toContain('OLDEST_NEWS');
   expect(await html('nyheder/index.html')).toContain('<p class="rss-link"><a href="/nyheder/rss/">Abonnér på nyheder (RSS)</a></p>');

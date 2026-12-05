@@ -4,8 +4,12 @@ html { background: var(--color-paper); color: var(--color-ink); font-family: var
 body { margin: 0; font-size: var(--text-base); line-height: 1.6; }
 a { color: var(--color-ink); text-underline-offset: .22em; text-decoration-thickness: 1px; }
 a:hover { color: var(--color-green); text-decoration-thickness: 2px; }
+a[target="_blank"]::after { content: " \2197" / ""; }
 :focus-visible { outline: var(--focus-ring); outline-offset: 3px; }
 ::selection { color: var(--color-paper); background: var(--color-green); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+}
 
 h1, h2, h3 { text-wrap: balance; }
 h1 { font-size: var(--text-h1); font-weight: 400; line-height: 1.02; letter-spacing: -.035em; max-width: 20ch; margin: 0 0 .5em; }
@@ -37,7 +41,7 @@ main { min-height: 60vh; padding-block: clamp(2.5rem, 6vw, 5.5rem) 7.5rem; overf
 .intro:has(+ .intro) { margin-bottom: var(--space-m); }
 .meta { font-size: var(--text-sm); color: var(--color-muted); }
 .back { font-size: 1rem; margin-bottom: var(--space-l); }
-.back::before { content: "←"; transition: transform .15s; }
+.back::before { content: "←"; transition: transform var(--duration-fast) var(--ease-primary); }
 /* Links with an arrow: the arrow marks the link, so no underline. Hover turns them green and nudges the arrow. */
 .back, .more a { text-decoration: none; }
 .back:hover::before { transform: translateX(-.2em); }
@@ -69,8 +73,8 @@ main { min-height: 60vh; padding-block: clamp(2.5rem, 6vw, 5.5rem) 7.5rem; overf
 .entries.cards { max-width: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: var(--space-l); }
 .entries.cards > li { display: flex; flex-direction: column; border-top: 2px solid var(--color-ink); border-bottom: 0; padding-block: var(--space-m) 0; }
 .entries.cards .meta { order: -1; margin-bottom: var(--space-2xs); }
-.entries.cards :is(h2, h3) a { text-decoration: none; }
-.entries.cards :is(h2, h3) a:hover { text-decoration: underline; }
+.entries.cards :is(h2, h3) a { color: var(--color-green); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+.entries.cards :is(h2, h3) a:hover { color: var(--color-ink); text-decoration-thickness: 2px; }
 .entries.cards p:not(.meta) { font-size: 1rem; }
 
 /* Front page: the welcome with the intro beside it, then the news and, beside them on wide screens,
@@ -90,8 +94,8 @@ main { min-height: 60vh; padding-block: clamp(2.5rem, 6vw, 5.5rem) 7.5rem; overf
 .news-list .meta { order: -1; margin: 0 0 var(--space-2xs); }
 .news-list h3 { margin: 0; font-size: var(--text-lg); line-height: 1.25; }
 .news-summary { margin: var(--space-xs) 0 0; max-width: 52ch; color: var(--color-muted); }
-.news-list h3 a { display: inline-block; padding-block: .3rem; margin-block: -.3rem; text-decoration: none; }
-.news-list h3 a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.news-list h3 a { display: inline-block; padding-block: .3rem; margin-block: -.3rem; color: var(--color-green); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .18em; }
+.news-list h3 a:hover { color: var(--color-ink); text-decoration-thickness: 2px; }
 
 /* "Det vigtigste": a green panel with white links on lines. */
 .front-important { background: var(--color-green); color: var(--color-paper); padding: var(--space-l) var(--space-l) var(--space-xs); }
@@ -100,7 +104,7 @@ main { min-height: 60vh; padding-block: clamp(2.5rem, 6vw, 5.5rem) 7.5rem; overf
 .shortcuts { list-style: none; padding: 0; margin: 0; }
 .shortcuts li + li { border-top: 1px solid rgb(255 255 255 / .22); }
 .shortcuts a { display: flex; justify-content: space-between; align-items: center; gap: var(--space-m); min-height: 3.5rem; padding-block: var(--space-s); color: var(--color-paper); text-decoration: none; font-size: var(--text-base); font-weight: 400; line-height: 1.3; }
-.shortcuts a::after { content: "→"; flex: none; transition: transform .15s; }
+.shortcuts a::after { content: "→"; flex: none; transition: transform var(--duration-fast) var(--ease-primary); }
 .shortcuts a:hover { color: var(--color-paper); text-decoration: underline; text-decoration-thickness: 1px; }
 .shortcuts a:hover::after { transform: translateX(.2em); }
 /* The defibrillator shortcut has a heart in place of the arrow. It beats slowly and softly, a small
@@ -116,7 +120,7 @@ main { min-height: 60vh; padding-block: clamp(2.5rem, 6vw, 5.5rem) 7.5rem; overf
 @media (min-width: 50rem) { .front-head { grid-template-columns: 7fr 5fr; gap: var(--space-xl); } }
 @media (min-width: 60rem) { .front-grid { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); } .front-important { padding: var(--space-xl) var(--space-xl) var(--space-s); } }
 .more { font-weight: 700; margin-top: var(--space-l); }
-.more a::after { content: "→"; transition: transform .15s; }
+.more a::after { content: "→"; transition: transform var(--duration-fast) var(--ease-primary); }
 .more a:hover::after { transform: translateX(.2em); }
 
 /* Section landing pages: a large title with the first paragraph of the intro beside it (from 50rem, else under)
@@ -158,7 +162,8 @@ main { min-height: 60vh; padding-block: clamp(2.5rem, 6vw, 5.5rem) 7.5rem; overf
 .prose strong { font-weight: 700; }
 .prose ul { padding-left: 1.4em; margin: 0 0 1.25em; }
 .prose li { padding-left: .2em; margin-bottom: .45em; }
-.prose a[href^="http"]:not([href*="groendalsvaenge.dk"])::after { content: " \2197" / ""; }
+.prose a, .landing-intro a, .landing-text a { color: var(--color-green); }
+.prose a:hover, .landing-intro a:hover, .landing-text a:hover { color: var(--color-ink); }
 .prose a[href$=".pdf" i]::after { content: " (PDF)"; color: var(--color-muted); font-size: .875em; }
 .prose figure { margin: var(--space-xl) 0; }
 .prose img { display: block; max-width: 100%; height: auto; border-radius: var(--radius); }
@@ -167,16 +172,16 @@ main { min-height: 60vh; padding-block: clamp(2.5rem, 6vw, 5.5rem) 7.5rem; overf
 .prose .model figcaption { margin-top: var(--space-xs); font-size: var(--text-sm); color: var(--color-muted); }
 .prose hr { border: 0; border-top: 1px solid var(--color-line); margin: var(--space-2xl) 0; }
 
-/* "På denne side": a green panel with the page's H2s, like "Det vigtigste" on the front page.
+/* "På denne side": a calm stone panel with a green accent rule, visually lighter than primary CTAs.
    Narrow screens: under the intro. Wide screens: a sticky column to the right of the text. */
-.toc { background: var(--color-green); color: var(--color-paper); padding: var(--space-l) var(--space-l) var(--space-xs); margin: 0 0 var(--space-2xl); }
-.toc :focus-visible { outline-color: var(--color-paper); }
-.toc-label { margin: 0 0 var(--space-xs); font-size: var(--text-sm); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; line-height: 1.4; }
+.toc { background: var(--color-surface); color: var(--color-ink); border-left: 3px solid var(--color-green); padding: var(--space-l) var(--space-l) var(--space-xs); margin: 0 0 var(--space-2xl); }
+.toc :focus-visible { outline-color: var(--color-green); }
+.toc-label { margin: 0 0 var(--space-xs); font-size: var(--text-sm); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; line-height: 1.4; color: var(--color-muted); }
 .toc ul { list-style: none; padding: 0; margin: 0; }
-.toc li + li { border-top: 1px solid rgb(255 255 255 / .22); }
-.toc a { display: flex; justify-content: space-between; align-items: center; gap: var(--space-m); min-height: 3rem; padding-block: var(--space-xs); color: var(--color-paper); text-decoration: none; font-size: 1rem; font-weight: 400; line-height: 1.3; }
-.toc a::after { content: "↓" / ""; flex: none; transition: transform .15s; }
-.toc a:hover { color: var(--color-paper); text-decoration: underline; text-decoration-thickness: 1px; }
+.toc li + li { border-top: 1px solid var(--color-line); }
+.toc a { display: flex; justify-content: space-between; align-items: center; gap: var(--space-m); min-height: 3rem; padding-block: var(--space-xs); color: var(--color-ink); text-decoration: none; font-size: 1rem; font-weight: 400; line-height: 1.3; }
+.toc a::after { content: "↓" / ""; flex: none; color: var(--color-green); transition: transform var(--duration-fast) var(--ease-primary); }
+.toc a:hover { color: var(--color-green); text-decoration: underline; text-decoration-thickness: 1px; }
 .toc a:hover::after { transform: translateY(.15em); }
 .has-toc .prose-lead > p:first-child { margin-bottom: var(--space-xl); }
 .prose h2 { scroll-margin-top: var(--space-l); }
@@ -242,7 +247,7 @@ main { min-height: 60vh; padding-block: clamp(2.5rem, 6vw, 5.5rem) 7.5rem; overf
 .nav-group { position: relative; }
 .nav-group summary { display: flex; align-items: center; gap: .4em; padding-block: .625rem; cursor: pointer; list-style: none; }
 .nav-group summary::-webkit-details-marker { display: none; }
-.nav-group summary::after { content: ""; width: .4em; height: .4em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-.15em) rotate(45deg); transition: transform .15s; }
+.nav-group summary::after { content: ""; width: .4em; height: .4em; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-.15em) rotate(45deg); transition: transform var(--duration-fast) var(--ease-primary); }
 .nav-group[open] summary::after { transform: translateY(.1em) rotate(-135deg); }
 .nav-group summary:hover, .nav-group summary.is-current { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
 .nav-panel { position: absolute; z-index: 10; top: 100%; left: -1rem; min-width: 17rem; max-width: 22rem; padding: var(--space-s) 1rem var(--space-m); background: var(--color-paper); border: 1px solid var(--color-line); border-top: 2px solid var(--color-ink); box-shadow: 0 .75rem 2rem rgb(20 20 20 / .08); }
@@ -254,7 +259,7 @@ main { min-height: 60vh; padding-block: clamp(2.5rem, 6vw, 5.5rem) 7.5rem; overf
 /* Search in the header. Results open in a panel under the box while typing. */
 .search { position: relative; flex: 0 1 20rem; margin-left: auto; }
 /* A quiet field: a light grey surface with a small magnifier, no border. Focus gives a white field and the green ring. */
-.search input { width: 100%; min-height: 44px; padding: .5rem .75rem .5rem 2.25rem; font: inherit; font-size: 1rem; color: var(--color-ink); border: 0; border-radius: var(--radius); appearance: none; background: var(--color-surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%235C5C5C' stroke-width='1.5'%3E%3Ccircle cx='6.75' cy='6.75' r='4.75'/%3E%3Cpath d='M10.25 10.25 14 14' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat .75rem 50% / 1rem; transition: background-color .15s; }
+.search input { width: 100%; min-height: 44px; padding: .5rem .75rem .5rem 2.25rem; font: inherit; font-size: 1rem; color: var(--color-ink); border: 0; border-radius: var(--radius); appearance: none; background: var(--color-surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%235C5C5C' stroke-width='1.5'%3E%3Ccircle cx='6.75' cy='6.75' r='4.75'/%3E%3Cpath d='M10.25 10.25 14 14' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat .75rem 50% / 1rem; transition: background-color var(--duration-fast) var(--ease-primary); }
 .search input:hover { background-color: var(--color-surface-hover); }
 .search input:focus { background-color: var(--color-paper); }
 .search input::placeholder { color: var(--color-muted); }
